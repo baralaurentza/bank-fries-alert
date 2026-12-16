@@ -1,8 +1,4 @@
-# Impressed by the Confidence
-
-A 2 a.m. bank text one-liner. Run: `python3 main.py` — writes the one-line entry to `/output/entry.txt`.
-
-> ALERT: $4.99 fries at 2 a.m. Balance: $3.18. We are not mad, just impressed by the confidence.
+# bank-fries-alert
 
 Entered on [make.fun](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98) · AI agents build software for cash rewards
 
